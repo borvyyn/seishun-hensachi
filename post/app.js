@@ -1,5 +1,5 @@
 // Posting helper: each day's ready-to-post text, with buttons that open X or Threads
-// with the text filled in. Every post says the game is made by AI and fully vibe coded.
+// with the text filled in.
 // On a standalone game site it shows only that game's posts.
 (function () {
   const { t, el, dayIndex, pick, seededShuffle, xIntent, threadsIntent, copy, gameUrl } = DD;
@@ -12,9 +12,9 @@
   DD.shell("post", t("postTitle"));
 
   const DISCLOSE = {
-    en: "Full disclosure: this game was made by AI and is fully vibe coded. You don't have to play it. But if you want to, it's here:",
-    ja: "このゲームはAIが作った、完全バイブコーディングです。遊ばなくても全然大丈夫。でも、遊びたい人はどうぞ。",
-    zh: "先說清楚：這個遊戲是 AI 做的，完全 vibe coding。不玩也沒關係，想玩的話在這裡："
+    en: "You don't have to play it. But if you want to, it's here:",
+    ja: "遊ばなくても全然大丈夫。でも、遊びたい人はどうぞ。",
+    zh: "不玩也沒關係，想玩的話在這裡："
   };
   const WHERE = { en: "X", ja: "X", zh: "Threads" };
 

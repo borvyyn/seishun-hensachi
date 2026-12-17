@@ -1,20 +1,20 @@
 // UI text for every page. {name} placeholders are filled in by DD.t().
 window.I18N = {
   tagline: {
-    en: "Small daily games. Made by AI, fully vibe coded. Play if you want to.",
-    ja: "毎日更新のミニゲーム。AI製・完全バイブコーディング。気が向いたらどうぞ。",
-    zh: "每日更新的小遊戲。AI 製作、完全 vibe coding。想玩再玩就好。"
+    en: "Small daily games. Play if you want to.",
+    ja: "毎日更新のミニゲーム。気が向いたらどうぞ。",
+    zh: "每日更新的小遊戲。想玩再玩就好。"
   },
   aboutTitle: { en: "About", ja: "このサイトについて", zh: "關於本站" },
   aboutBody: {
-    en: "Every game here was made by AI and is fully vibe coded. Nobody has to play them. New puzzles appear at midnight your time.",
-    ja: "ここのゲームはすべてAIが作った、完全バイブコーディング作品です。遊ばなくても大丈夫。毎日0時に新しい問題が出ます。",
-    zh: "這裡的遊戲全部由 AI 製作，完全 vibe coding。不玩也沒關係。每天午夜會出新題目。"
+    en: "Free, no sign-up. Nobody has to play them. New puzzles appear at midnight your time.",
+    ja: "無料・登録なしで遊べます。遊ばなくても大丈夫。毎日0時に新しい問題が出ます。",
+    zh: "免費、不用註冊。不玩也沒關係。每天午夜會出新題目。"
   },
   aboutSolo: {
-    en: "This game was made by AI and is fully vibe coded. You don't have to play it. But if you want to, have fun.",
-    ja: "このゲームはAIが作った、完全バイブコーディング作品です。遊ばなくても大丈夫。遊びたい人はどうぞ。",
-    zh: "這個遊戲由 AI 製作，完全 vibe coding。不玩也沒關係，想玩就玩吧。"
+    en: "Free, no sign-up. You don't have to play it. But if you want to, have fun.",
+    ja: "無料・登録なしで遊べます。遊ばなくても大丈夫。遊びたい人はどうぞ。",
+    zh: "免費、不用註冊。不玩也沒關係，想玩就玩吧。"
   },
   games: { en: "Games", ja: "ゲーム", zh: "遊戲" },
   home: { en: "Home", ja: "ホーム", zh: "首頁" },
@@ -95,7 +95,7 @@ window.I18N = {
   oracleLuckyNumber: { en: "Lucky number", ja: "ラッキーナンバー", zh: "幸運數字" },
   oracleLuckyTime: { en: "Lucky time", ja: "ラッキータイム", zh: "幸運時段" },
   oracleAdvice: { en: "Advice", ja: "ひとこと", zh: "今日建議" },
-  oracleNote: { en: "For fun only. Written by AI.", ja: "お遊びです。AIが書いています。", zh: "僅供娛樂，內容由 AI 撰寫。" },
+  oracleNote: { en: "For fun only.", ja: "お遊びです。", zh: "僅供娛樂。" },
 
   // Daily Platformer
   platformerName: { en: "Daily Platformer", ja: "デイリー・スピードラン", zh: "每日速通" },

@@ -1,7 +1,6 @@
 // 青春偏差値診断: 10 questions, each answer worth 0-3 points, turned into a 偏差値 and a "top X%".
 (function () {
   const { el, url, save, load } = DD;
-  const AI_NOTE = "（AI製・完全バイブコーディング）";
   const TAG = "#青春偏差値";
   const app = document.getElementById("app");
   document.title = "青春偏差値診断";
@@ -46,7 +45,7 @@
   function intro() {
     app.replaceChildren(
       el("div", { class: "box" },
-        el("div", { class: "meta" }, TAG + " · " + AI_NOTE),
+        el("div", { class: "meta" }, TAG),
         el("h1", {}, "青春偏差値診断"),
         el("p", {}, "10問に答えるだけで、あなたの青春を偏差値で判定します。上位何％かもわかります。"),
         el("button", { class: "btn btn-block", onclick: () => ask(0, 0) }, "診断スタート")
@@ -81,8 +80,7 @@
       `「${tier.title}」でした`,
       "偏差値70超えた人はリプで教えて",
       DD.gameUrl("seishun"),
-      TAG,
-      AI_NOTE
+      TAG
     ].join("\n");
 
     app.replaceChildren(
